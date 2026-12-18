@@ -3,7 +3,7 @@ server_socket = socket.socket(
     socket.AF_INET,
     socket.SOCK_DGRAM
 )
-server_socket.bind(("127.0.0.1", 5000))
+server_socket.bind(("127.0.0.1", 5271))
 print("UDP Server is ready...")
 
 while True:
